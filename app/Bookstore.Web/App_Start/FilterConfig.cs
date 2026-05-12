@@ -1,13 +1,5 @@
-﻿using System.Web.Mvc;
-
+// FilterConfig is no longer needed - filters are configured in Program.cs
+// Kept as empty placeholder to avoid breaking references
 namespace Bookstore.Web
 {
-    public class FilterConfig
-    {
-        public static void RegisterGlobalFilters(GlobalFilterCollection filters)
-        {
-            filters.Add(new HandleErrorAttribute());
-            filters.Add(new AuthorizeAttribute());
-        }
-    }
 }
